@@ -218,6 +218,10 @@ Springs are a ~30 line semi-implicit Euler integrator running at a fixed 120Hz s
 
 The field and spring are framework-free internally; the React layer, the Vue entry, and the vanilla entry are all thin adapters over the same core.
 
+## Support
+
+If near-field saved you some time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/itsthilinar).
+
 ## License
 
 MIT

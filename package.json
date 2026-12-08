@@ -23,6 +23,7 @@
   },
   "homepage": "https://nearfield.thilina.dev",
   "bugs": "https://github.com/itsthilinar/near-field/issues",
+  "funding": "https://ko-fi.com/itsthilinar",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
